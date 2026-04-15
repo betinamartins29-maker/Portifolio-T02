@@ -1,0 +1,22 @@
+body {
+color: greenyellow;
+background-color: black;
+
+}
+
+.foto-perfil{
+
+    width: 200px;
+    height: 200px;
+    border-radius: 60%;
+    display: block;
+    margin: 20px auto;
+    object-fit: cover;
+    border: 4px greenyellow;
+    
+}
+
+
+
+
+
